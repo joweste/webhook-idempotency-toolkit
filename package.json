@@ -1,0 +1,31 @@
+{
+  "name": "webhook-idempotency-toolkit",
+  "version": "1.0.0",
+  "description": "A tiny, dependency-free Express middleware + in-memory store that makes webhook endpoints safe against duplicate deliveries (retries) from payment providers (Stripe, PagSeguro, Mercado Pago, etc).",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo:server": "ts-node demo/payment-webhook-server.ts",
+    "demo:simulate": "ts-node demo/simulate-retries.ts",
+    "demo": "ts-node demo/run-demo.ts",
+    "test": "jest --runInBand",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.9",
+    "@types/supertest": "^6.0.2",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4",
+    "ts-jest": "^29.1.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.3"
+  }
+}
